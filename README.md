@@ -88,7 +88,11 @@ I use this section to showcase my development work, programming projects, and AI
 
 - **LinkedIn:** [Sakthi Shanmugam J](https://www.linkedin.com/in/sakthi-shanmugam-j-b87b90385/)
 - **GitHub:** [sakthishanmugam-j](https://github.com/sakthishanmugam-j)
+- **Email:** [sakthishanmugamj2007@gmail.com](mailto:sakthishanmugamj2007@gmail.com)
 
 ---
 
 ⭐ *Building ideas into applications, one project at a time.*
+---
+
+
