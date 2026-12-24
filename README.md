@@ -111,7 +111,7 @@ PSG College of Arts & Science, Coimbatore.
 ## 🤝 Let's Connect
 
 - 🌐 Portfolio: [Explore My Portfolio](YOUR_PORTFOLIO_URL)
-- 💼 LinkedIn: [Connect With Me](YOUR_LINKEDIN_URL)
+- 💼 LinkedIn: [[Connect With Me](YOUR_LINKEDIN_URL)](https://www.linkedin.com/in/sakthi-shanmugam-j-b87b90385?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - 🐙 GitHub: [Explore My Work](https://github.com/sakthishanmugam-j)
 
 ---
